@@ -1,0 +1,19 @@
+{
+  "name": "qa-playwright-assignment",
+  "version": "1.0.0",
+  "description": "Playwright automation for SauceDemo - Senior QA Assignment",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "qa"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
